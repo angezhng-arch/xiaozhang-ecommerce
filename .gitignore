@@ -1,0 +1,38 @@
+# Local workspace & build artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.chroma/
+.workflow_checkpoints/
+
+# Node / frontend
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Java / Maven
+target/
+.mvn/repository/
+
+# Runtime output
+logs/
+downloads/
+*.log
+*.pid
+test-results/
+playwright-report/
+coverage/
+
+# 本地密钥与运行配置，禁止提交到版本库
+.env
+.env.*
+!.env.example
+app.env
+**/app.env
+*.pem

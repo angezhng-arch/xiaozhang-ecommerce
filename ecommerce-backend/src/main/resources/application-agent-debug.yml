@@ -1,0 +1,4 @@
+agent:
+  service:
+    # 仅供本地联调 Profile 使用；生产 Profile 不提供默认服务令牌。
+    auth-token: ${AGENT_SERVICE_AUTH_TOKEN:xiaozhang-agent-service}
